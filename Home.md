@@ -24,7 +24,7 @@ There are two independent versions of implementations, each equipped with a soph
 
 ### &#x1F537; __*SDCOR _ with visualization - read data from RAM*__:
 
-![SDCOR with visualizations](https://github.com/sana33/SDCOR/images/SDCOR_RAMversion.png)
+![SDCOR with visualizations](/images/SDCOR_RAMversion.png)
 
 In this version, for the ease of visualizations, the input data along with the anomaly labels are totally loaded into memory. Therefore, various kinds of plots could be provided and moreover, for different steps of the algorithm, there are facilities to plot the data with specific parameters. The details of the GUI are represented as follows:
 
